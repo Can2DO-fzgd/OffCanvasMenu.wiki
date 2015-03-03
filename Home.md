@@ -1,4 +1,3 @@
-@@ -0,0 +1,68 @@
 <!DOCTYPE html>
 <html lang="en" class="no-js">
 <head>
@@ -7,12 +6,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"> 
 <title>Off-Canvas Menu Effects - Top Side</title>
 
-<link rel="stylesheet" type="text/css" href="css/normalize.css" />
-<link rel="stylesheet" type="text/css" href="css/demo.css" />
+<link rel="stylesheet" type="text/css" href="https://github.com/Can2DO-fzgd/OffCanvasMenu/blob/master/css/normalize.css" />
+<link rel="stylesheet" type="text/css" href="https://github.com/Can2DO-fzgd/OffCanvasMenu/blob/master/css/demo.css" />
 
 <!--必要样式-->
-<link rel="stylesheet" type="text/css" href="fonts/font-awesome-4.2.0/css/font-awesome.min.css" />
-<link rel="stylesheet" type="text/css" href="css/menu_topside.css" />
+<link rel="stylesheet" type="text/css" href="https://github.com/Can2DO-fzgd/OffCanvasMenu/blob/master/fonts/font-awesome-4.2.0/css/font-awesome.min.css" />
+<link rel="stylesheet" type="text/css" href="https://github.com/Can2DO-fzgd/OffCanvasMenu/blob/master/css/menu_topside.css" />
 <!--[if IE]>
 <script src="js/html5.js"></script>
 <![endif]-->
@@ -23,7 +22,7 @@
 
 	<div class="menu-wrap">
 		<nav class="menu-top">
-			<div class="profile"><img src="img/user1.png" alt="Matthew Greenberg"/><span>Matthew Greenberg</span></div>
+			<div class="profile"><img src="https://github.com/Can2DO-fzgd/OffCanvasMenu/blob/master/img/user1.png" alt="Matthew Greenberg"/><span>Matthew Greenberg</span></div>
 			<div class="icon-list">
 				<a href="#"><i class="fa fa-fw fa-star-o"></i></a>
 				<a href="#"><i class="fa fa-fw fa-bell-o"></i></a>
@@ -62,9 +61,8 @@
 	
 </div><!-- /container -->
 
-<script src="js/classie.js"></script>
-<script src="js/main.js"></script>
+<script src="https://github.com/Can2DO-fzgd/OffCanvasMenu/blob/master/js/classie.js"></script>
+<script src="https://github.com/Can2DO-fzgd/OffCanvasMenu/blob/master/js/main.js"></script>
 
 </body>
 </html>
- No newline at end of file
